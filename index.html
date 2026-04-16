@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Extensions — Браузерные расширения</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Темная тема по умолчанию -->
+    <div class="theme-toggle" id="themeToggle">
+        <i class="fas fa-sun"></i>
+    </div>
+
+    <!-- Главный хедер -->
+    <header id="home">
+        <nav class="navbar">
+            <div class="nav-brand">
+                <i class="fas fa-map-marker-alt"></i>
+                <span>Extensions</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home">Главная</a></li>
+                <li><a href="#products">Продукты</a></li>
+                <li><a href="#about">О нас</a></li>
+                <li><a href="#features">Преимущества</a></li>
+                <li><a href="#contacts">Контакты</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+        
+        <!-- Герой-секция -->
+        <div class="hero">
+            <div class="hero-content">
+                <h1>Парсинг карт <span class="gradient-text">в 1 клик</span></h1>
+                <p class="hero-subtitle">Автоматизируйте сбор данных с Яндекс.Карт, 2ГИС и Google Maps. 
+                Быстро, надёжно, без блокировок.</p>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <div class="stat-number" data-target="5000">0</div>
+                        <div>пользователей</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number" data-target="100000">0</div>
+                        <div>запарсено объектов</div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-cta">
+                <button class="cta-button primary">Начать парсинг</button>
+                <button class="cta-button secondary">Посмотреть демо</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Продукты -->
+    <section id="products" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Наши продукты</h2>
+                <p>Выберите сервис для парсинга</p>
+            </div>
+            
+            <div class="products-grid">
+                <!-- Карточка 1 -->
+                <article class="product-card" data-modal="yandex">
+                    <div class="card-icon">
+                        <i class="fas fa-map-marked-alt"></i>
+                    </div>
+                    <h3>Парсер Яндекс.Карт</h3>
+                    <p>Названия, адреса, телефоны, рейтинги, отзывы, фото</p>
+                    <ul class="features-list">
+                        <li><i class="fas fa-bolt"></i>Скорость ×10</li>
+                        <li><i class="fas fa-download"></i>CSV/Excel/JSON</li>
+                        <li><i class="fas fa-shield-alt"></i>Антибот</li>
+                    </ul>
+                    <div class="price">от 990₽</div>
+                </article>
+
+                <!-- Карточка 2 -->
+                <article class="product-card" data-modal="digis">
+                    <div class="card-icon">
+                        <i class="fas fa-city"></i>
+                    </div>
+                    <h3>Парсер 2ГИС</h3>
+                    <p>Все города России и СНГ. Контакты, часы работы, категории</p>
+                    <ul class="features-list">
+                        <li><i class="fas fa-globe"></i>500+ городов</li>
+                        <li><i class="fas fa-filter"></i>По районам</li>
+                        <li><i class="fas fa-magic"></i>Автоочистка</li>
+                    </ul>
+                    <div class="price">от 1290₽</div>
+                </article>
+
+                <!-- Карточка 3 -->
+                <article class="product-card" data-modal="google">
+                    <div class="card-icon">
+                        <i class="fab fa-google"></i>
+                    </div>
+                    <h3>Парсер Google Карт</h3>
+                    <p>Международные данные. Отзывы, фото, товары, услуги</p>
+                    <ul class="features-list">
+                        <li><i class="fas fa-language"></i>100+ языков</li>
+                        <li><i class="fas fa-star"></i>Отзывы + фото</li>
+                        <li><i class="fas fa-cogs"></i>Гибкий экспорт</li>
+                    </ul>
+                    <div class="price">от 1490₽</div>
+                </article>
+
+                <!-- Карточка 4 -->
+                <article class="product-card" data-modal="proxy">
+                    <div class="card-icon">
+                        <i class="fas fa-network-wired"></i>
+                    </div>
+                    <h3>Прокси-серверы</h3>
+                    <p>Без блокировок. HTTP/SOCKS5. 24/7 стабильность</p>
+                    <ul class="features-list">
+                        <li><i class="fas fa-tachometer-alt"></i>Высокая скорость</li>
+                        <li><i class="fas fa-map"></i>100+ локаций</li>
+                        <li><i class="fas fa-clock"></i>24/7 uptime</li>
+                    </ul>
+                    <div class="price">от 50₽/день</div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- О нас -->
+    <section id="about" class="section dark-bg">
+        <div class="container">
+            <div class="section-header">
+                <h2>О нас</h2>
+                <p>5+ лет создаём инструменты для профессионалов</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Мы команда разработчиков, которая знает, как важно быстро собирать актуальные данные с карт-сервисов.</p>
+                    <div class="features-grid">
+                        <div class="feature-item">
+                            <i class="fas fa-code"></i>
+                            <h4>Профессиональный код</h4>
+                            <p>Оптимизировано под максимальную скорость</p>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-headset"></i>
+                            <h4>Поддержка 24/7</h4>
+                            <p>Поможем с любой задачей</p>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-shield-halved"></i>
+                            <h4>Гарантия качества</h4>
+                            <p>Работает или возвращаем деньги</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Преимущества -->
+    <section id="features" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Почему MapParsers?</h2>
+                <p>Сравните с конкурентами</p>
+            </div>
+            <div class="comparison-table">
+                <table>
+                    <thead>
+                        <tr>
+                            <th></th>
+                            <th>MapParsers</th>
+                            <th>Конкуренты</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Скорость парсинга</td>
+                            <td><i class="fas fa-check-circle green"></i></td>
+                            <td><i class="fas fa-times-circle red"></i></td>
+                        </tr>
+                        <tr>
+                            <td>Обновления</td>
+                            <td><i class="fas fa-check-circle green"></i></td>
+                            <td><i class="fas fa-clock red"></i></td>
+                        </tr>
+                        <tr>
+                            <td>Поддержка</td>
+                            <td><i class="fas fa-check-circle green"></i></td>
+                            <td><i class="fas fa-question-circle red"></i></td>
+                        </tr>
+                        <tr>
+                            <td>Антибот</td>
+                            <td><i class="fas fa-check-circle green"></i></td>
+                            <td><i class="fas fa-times-circle red"></i></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Контакты -->
+    <section id="contacts" class="section dark-bg">
+        <div class="container">
+            <div class="section-header">
+                <h2>Свяжитесь с нами</h2>
+                <p>Готовы начать? Напишите нам!</p>
+            </div>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <h4>Email</h4>
+                        <p>support@mappers.ru</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <i class="fab fa-telegram"></i>
+                    <div>
+                        <h4>Telegram</h4>
+                        <p>@mapparsers</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <i class="fab fa-whatsapp"></i>
+                    <div>
+                        <h4>WhatsApp</h4>
+                        <p>+7 (900) 123-45-67</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Модальное окно -->
+    <div class="modal-overlay" id="modalOverlay">
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="modal-body" id="modalBody">
+                <!-- Контент модалки будет подставляться JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Подвал -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 MapParsers. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
